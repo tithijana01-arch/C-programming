@@ -1,0 +1,6 @@
+#include<stdio.h>
+int main(){
+    int myInt;
+    printf("%zu\n",sizeof(myInt));
+    return 0;
+}
